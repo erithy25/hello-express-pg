@@ -1,0 +1,17 @@
+{
+  "name": "hello-express-pg",
+  "version": "1.0.0",
+  "description": "Minimal Express + PostgreSQL hello-world. Listens on 0.0.0.0:$PORT and connects via $DATABASE_URL.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.13.1"
+  },
+  "license": "MIT"
+}
